@@ -1,0 +1,46 @@
+.admin-dashboard-page { min-height: 100vh; color: #193b29; background: #f5faf7; }
+.admin-dashboard-main { width: min(1160px, 92%); margin: 0 auto; padding: 40px 0 72px; }
+.admin-dashboard-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 24px; }
+.admin-dashboard-eyebrow { margin: 0 0 8px; color: #078653; font-size: 11px; font-weight: 800; letter-spacing: 1.7px; }
+.admin-dashboard-heading h1 { margin: 0; color: #173c2b; font-size: clamp(30px, 4vw, 40px); letter-spacing: -1.4px; }
+.admin-dashboard-heading p:last-child { margin: 8px 0 0; color: #78877e; font-size: 13px; }
+.admin-dashboard-badge { padding: 8px 12px; color: #087f50; background: #e7f6ed; border-radius: 20px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+.admin-stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; margin-bottom: 20px; }
+.admin-stat-card { min-height: 116px; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; background: #fff; border: 1px solid #e5eee8; border-radius: 13px; box-shadow: 0 7px 24px #173c2908; }
+.admin-stat-card span { color: #78877e; font-size: 12px; }
+.admin-stat-card strong { color: #087f50; font-size: 30px; line-height: 1; }
+.admin-section { margin-top: 20px; padding: 22px; background: #fff; border: 1px solid #e5eee8; border-radius: 15px; box-shadow: 0 7px 24px #173c2908; }
+.admin-section-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; margin-bottom: 18px; }
+.admin-section-header h2 { margin: 0; color: #173c2b; font-size: 18px; }
+.admin-section-header p { margin: 6px 0 0; color: #89958d; font-size: 12px; }
+.admin-search-form { display: flex; gap: 7px; }
+.admin-search-form input { width: min(280px, 35vw); min-height: 39px; padding: 8px 10px; color: #193b29; border: 1px solid #dce9df; border-radius: 7px; font: inherit; font-size: 12px; }
+.admin-search-form button, .admin-complaint-controls > button { min-height: 39px; padding: 8px 12px; color: #fff; background: #087f50; border: 0; border-radius: 7px; font: inherit; font-size: 12px; font-weight: 700; }
+.admin-search-form button:disabled, .admin-complaint-controls > button:disabled { opacity: .6; cursor: wait; }
+.admin-table-wrap { overflow-x: auto; }
+.admin-users-table { width: 100%; border-collapse: collapse; text-align: left; }
+.admin-users-table th { padding: 10px 12px; color: #78877e; background: #f7faf8; font-size: 11px; font-weight: 700; }
+.admin-users-table td { padding: 12px; color: #31533e; border-top: 1px solid #edf2ee; font-size: 12px; }
+.admin-users-table td:nth-child(2) { overflow-wrap: anywhere; }
+.admin-status-filter, .admin-complaint-controls label { display: flex; flex-direction: column; gap: 6px; color: #41594a; font-size: 11px; font-weight: 700; }
+.admin-status-filter select, .admin-complaint-controls select, .admin-complaint-controls textarea { min-height: 38px; padding: 8px 10px; color: #193b29; background: #fff; border: 1px solid #dce9df; border-radius: 7px; font: inherit; font-size: 12px; }
+.admin-complaint-list { display: flex; flex-direction: column; gap: 12px; }
+.admin-complaint-card { padding: 17px; border: 1px solid #e6eee8; border-radius: 11px; }
+.admin-complaint-top { display: flex; justify-content: space-between; gap: 12px; }
+.admin-complaint-category { color: #078653; font-size: 10px; font-weight: 800; letter-spacing: .5px; }
+.admin-complaint-top h3 { margin: 5px 0; color: #193b29; font-size: 15px; }
+.admin-complaint-top p, .admin-complaint-top time { margin: 0; color: #89958d; font-size: 11px; }
+.admin-complaint-top time { white-space: nowrap; }
+.admin-complaint-description { margin: 13px 0; color: #41594a; font-size: 13px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-complaint-controls { display: grid; grid-template-columns: 150px 1fr auto; align-items: end; gap: 11px; }
+.admin-complaint-controls textarea { width: 100%; resize: vertical; line-height: 1.5; }
+.admin-empty, .admin-dashboard-state { padding: 24px; color: #89958d; background: #f8fbf9; border: 1px dashed #dce9df; border-radius: 10px; font-size: 13px; text-align: center; }
+.admin-dashboard-state { width: min(1160px, 92%); margin: 40px auto; border: 0; background: transparent; }
+.admin-dashboard-message { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 12px 0; padding: 12px 15px; border-radius: 9px; font-size: 13px; }
+.admin-dashboard-message.is-error { color: #9e352d; background: #fff0ee; border: 1px solid #f6d1cc; }
+.admin-dashboard-message.is-success { color: #087044; background: #eaf7ef; border: 1px solid #ccebd6; }
+.admin-dashboard-message button { padding: 7px 10px; color: #087f50; background: #fff; border: 1px solid #dce9df; border-radius: 7px; font: inherit; font-weight: 700; }
+.admin-route-state { padding: 80px 20px; color: #78877e; text-align: center; }
+.admin-route-state button { margin-left: 8px; padding: 7px 10px; color: #087f50; background: #fff; border: 1px solid #dce9df; border-radius: 7px; }
+@media (max-width: 800px) { .admin-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .admin-complaint-controls { grid-template-columns: 1fr; } .admin-complaint-controls > button { justify-self: start; } }
+@media (max-width: 600px) { .admin-dashboard-main { padding: 30px 0 50px; } .admin-dashboard-heading, .admin-section-header { align-items: stretch; flex-direction: column; } .admin-dashboard-badge { align-self: flex-start; } .admin-stats-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .admin-stat-card { min-height: 98px; padding: 14px; } .admin-stat-card strong { font-size: 25px; } .admin-section { padding: 18px 14px; } .admin-search-form input { width: 100%; } .admin-search-form { width: 100%; } .admin-status-filter { align-items: flex-start; } .admin-complaint-top { flex-direction: column; } }

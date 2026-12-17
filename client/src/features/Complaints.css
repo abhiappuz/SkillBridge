@@ -1,0 +1,42 @@
+.complaints-page { min-height: 100vh; color: #193b29; background: #f5faf7; }
+.complaints-main { width: min(960px, 90%); margin: 0 auto; padding: 44px 0 72px; }
+.complaints-heading { margin-bottom: 25px; }
+.complaints-eyebrow { margin: 0 0 9px; color: #078653; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
+.complaints-heading h1 { margin: 0; color: #173c2b; font-size: clamp(32px, 4vw, 42px); letter-spacing: -1.5px; }
+.complaints-heading > p:last-child { margin-top: 9px; color: #78877e; line-height: 1.6; }
+.complaints-form-card, .complaints-list-section { padding: 24px; background: #fff; border: 1px solid #e5eee8; border-radius: 16px; box-shadow: 0 8px 28px #173c2908; }
+.complaints-form-card { margin-bottom: 22px; }
+.complaints-section-title { margin-bottom: 19px; }
+.complaints-section-title h2 { margin: 0; color: #173c2b; font-size: 19px; }
+.complaints-section-title p { margin: 6px 0 0; color: #89958d; font-size: 12px; line-height: 1.6; }
+.complaints-form { display: grid; grid-template-columns: 1fr; gap: 9px; }
+.complaints-form label { margin-top: 4px; color: #41594a; font-size: 12px; font-weight: 700; }
+.complaints-form input, .complaints-form select, .complaints-form textarea { width: 100%; padding: 11px 12px; color: #193b29; background: #fff; border: 1px solid #dce9df; border-radius: 8px; font: inherit; font-size: 14px; }
+.complaints-form textarea { min-height: 120px; resize: vertical; line-height: 1.55; }
+.complaints-form input:focus, .complaints-form select:focus, .complaints-form textarea:focus { outline: 2px solid #b6e3c8; border-color: #078653; }
+.complaints-form button { justify-self: start; min-height: 42px; margin-top: 7px; padding: 10px 16px; color: #fff; background: #087f50; border: 0; border-radius: 8px; font: inherit; font-size: 13px; font-weight: 700; }
+.complaints-form button:disabled { opacity: .6; cursor: wait; }
+.complaints-list-section { margin-top: 22px; }
+.complaints-list { display: flex; flex-direction: column; gap: 12px; }
+.complaint-card { padding: 18px; border: 1px solid #e6eee8; border-radius: 11px; }
+.complaint-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
+.complaint-category { color: #078653; font-size: 11px; font-weight: 800; letter-spacing: .5px; }
+.complaint-card h3 { margin: 6px 0 0; color: #193b29; font-size: 15px; }
+.complaint-status { flex: 0 0 auto; padding: 6px 9px; color: #8a6716; background: #fff7df; border-radius: 20px; font-size: 11px; font-weight: 800; }
+.complaint-status.status-in-progress { color: #3e6798; background: #edf5ff; }
+.complaint-status.status-resolved { color: #087044; background: #eaf7ef; }
+.complaint-status.status-rejected { color: #9e352d; background: #fff0ee; }
+.complaint-description { margin: 13px 0 0; color: #41594a; font-size: 13px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.complaint-card time { display: block; margin-top: 12px; color: #89958d; font-size: 11px; }
+.complaint-response { margin-top: 15px; padding: 13px 14px; color: #31533e; background: #f2f8f4; border-left: 3px solid #078653; border-radius: 0 8px 8px 0; }
+.complaint-response strong { font-size: 12px; }
+.complaint-response p { margin: 5px 0 0; font-size: 13px; line-height: 1.6; white-space: pre-wrap; }
+.complaints-message { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; padding: 12px 15px; border-radius: 9px; font-size: 13px; }
+.complaints-message.is-error { color: #9e352d; background: #fff0ee; border: 1px solid #f6d1cc; }
+.complaints-message.is-success { color: #087044; background: #eaf7ef; border: 1px solid #ccebd6; }
+.complaints-message button { color: #087f50; background: #fff; border: 1px solid #dce9df; border-radius: 7px; padding: 7px 10px; font: inherit; font-weight: 700; }
+.complaints-empty, .complaints-state { min-height: 150px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; color: #78877e; text-align: center; }
+.complaints-empty { background: #f8fbf9; border: 1px dashed #dce9df; border-radius: 12px; }
+.complaints-empty h3 { margin: 0 0 7px; color: #41594a; font-size: 15px; }
+.complaints-empty p { max-width: 380px; margin: 0; font-size: 12px; line-height: 1.6; }
+@media (max-width: 600px) { .complaints-main { padding: 32px 0 52px; } .complaints-form-card, .complaints-list-section { padding: 19px 16px; } .complaint-card-header { flex-direction: column; } }

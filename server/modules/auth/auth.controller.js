@@ -47,6 +47,7 @@ const register = async (req, res) => {
       id: user._id,
       username: user.username,
       email: user.email,
+      accessRole: user.accessRole,
     };
 
     res.status(201).json({ token, user: userResponse });
@@ -88,6 +89,7 @@ const login = async (req, res) => {
       id: user._id,
       username: user.username,
       email: user.email,
+      accessRole: user.accessRole,
     };
 
     res.json({ token, user: userResponse });
@@ -114,6 +116,7 @@ const me = async (req, res) => {
       id: user._id,
       username: user.username,
       email: user.email,
+      accessRole: user.accessRole,
     };
 
     res.json(userResponse);

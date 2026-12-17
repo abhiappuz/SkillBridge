@@ -2,6 +2,18 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import Login from './features/auth/Login';
 import './App.css';
 import Register from './features/auth/Register';
+import Dashboard from './features/dashboard/Dashboard';
+import MySkills from './features/skills/MySkills';
+import ExploreSkills from './features/ExploreSkills';
+import LearningRequests from './features/LearningRequests';
+import LearningSessions from './features/LearningSessions';
+import MyProfile from './features/MyProfile';
+import AccountSettings from './features/AccountSettings';
+import Complaints from './features/Complaints';
+import AdminDashboard from './features/admin/AdminDashboard';
+import AdminRoute from './components/AdminRoute';
+import UserRoute from './components/UserRoute';
+import AdminComplaints from './features/admin/AdminComplaints';
 
 function Home() {
 const categories = [
@@ -181,6 +193,16 @@ return (
 <Route path="/" element={<Home />} />
 <Route path="/login" element={<Login />} />
 <Route path="/register" element={<Register />} />
+<Route path="/dashboard" element={<UserRoute><Dashboard /></UserRoute>} />
+<Route path="/my-skills" element={<UserRoute><MySkills /></UserRoute>} />
+<Route path="/explore" element={<UserRoute><ExploreSkills /></UserRoute>} />
+<Route path="/requests" element={<UserRoute><LearningRequests /></UserRoute>} />
+<Route path="/sessions" element={<UserRoute><LearningSessions /></UserRoute>} />
+<Route path="/profile" element={<UserRoute><MyProfile /></UserRoute>} />
+<Route path="/account-settings" element={<UserRoute><AccountSettings /></UserRoute>} />
+<Route path="/complaints" element={<UserRoute><Complaints /></UserRoute>} />
+<Route path="/admin" element={<AdminRoute><AdminDashboard /></AdminRoute>} />
+<Route path="/admin/complaints" element={<AdminRoute><AdminComplaints /></AdminRoute>} />
 </Routes>
 </BrowserRouter>
 );

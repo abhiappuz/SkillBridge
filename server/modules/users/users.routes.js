@@ -5,12 +5,13 @@
  */
 const express = require('express');
 const router = express.Router();
-const { getProfile, updateProfile } = require('./users.controller');
+const { getProfile, updateProfile, updateAccount } = require('./users.controller');
+const { authenticate } = require('../auth/auth.middleware');
 
-// Auth middleware will be applied here once implemented
-// router.use(require('../auth/auth.middleware'));
+router.use(authenticate);
 
 router.get('/profile', getProfile);
 router.patch('/profile', updateProfile);
+router.patch('/account', updateAccount);
 
 module.exports = router;

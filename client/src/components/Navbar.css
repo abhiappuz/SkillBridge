@@ -1,0 +1,94 @@
+.shared-navbar {
+    min-height: 76px;
+    padding: 12px max(6%, calc((100% - 1160px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: #fff;
+    border-bottom: 1px solid #e5eee8;
+}
+
+.shared-navbar-brand {
+    flex: 0 0 auto;
+    color: #173c2b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+}
+
+.shared-navbar-brand span { color: #078653; }
+
+.shared-navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.shared-navbar-link,
+.shared-navbar-logout {
+    padding: 9px 11px;
+    color: #65796c;
+    background: transparent;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.shared-navbar-link:hover,
+.shared-navbar-logout:hover { color: #078653; background: #f2f8f4; }
+
+.shared-navbar-link.is-active {
+    color: #087f50;
+    background: #e7f6ed;
+}
+
+.shared-navbar-logout {
+    margin-left: 4px;
+    color: #087f50;
+    border: 1px solid #dce9df;
+}
+
+@media (max-width: 900px) {
+    .shared-navbar { gap: 12px; }
+    .shared-navbar-links { gap: 2px; }
+    .shared-navbar-link, .shared-navbar-logout { padding: 8px; font-size: 12px; }
+}
+
+@media (max-width: 700px) {
+    .shared-navbar {
+        padding: 14px 5%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .shared-navbar-brand { font-size: 22px; }
+
+    .shared-navbar-links {
+        flex: 1 0 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
+    }
+
+    .shared-navbar-link,
+    .shared-navbar-logout {
+        width: 100%;
+        padding: 9px 5px;
+        text-align: center;
+        white-space: normal;
+        font-size: 12px;
+    }
+
+    .shared-navbar-logout { margin-left: 0; }
+}

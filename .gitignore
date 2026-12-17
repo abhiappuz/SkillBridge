@@ -1,0 +1,26 @@
+# Environment secrets. Keep example configuration files shareable.
+.env
+.env.*
+!.env.example
+!.env.*.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+build/
+coverage/
+client/.vite/
+
+# Local CodeZero workspace state
+.code0/
+
+# Logs and local editor state
+logs/
+*.log
+*.local
+.DS_Store

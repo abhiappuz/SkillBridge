@@ -1,0 +1,289 @@
+.explore-skills-page {
+    min-height: 100vh;
+    color: #193b29;
+    background: #f5faf7;
+}
+
+.explore-main {
+    width: min(1160px, 88%);
+    margin: 0 auto;
+    padding: 52px 0 76px;
+}
+
+.explore-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.explore-eyebrow {
+    margin-bottom: 10px;
+    color: #078653;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.explore-heading h1 {
+    margin: 0;
+    color: #173c2b;
+    font-size: clamp(32px, 4vw, 42px);
+    letter-spacing: -1.5px;
+}
+
+.explore-heading > div:first-child > p:last-child {
+    margin-top: 10px;
+    color: #78877e;
+}
+
+.explore-result-count {
+    padding: 10px 15px;
+    color: #087f50;
+    background: #e7f6ed;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.explore-filters {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e5eee8;
+    border-radius: 14px;
+}
+
+.explore-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #41594a;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.explore-search-field { flex: 1; min-width: 0; }
+.explore-category-field { width: min(260px, 35%); }
+
+.explore-filters input,
+.explore-filters select {
+    min-height: 44px;
+    width: 100%;
+    padding: 10px 12px;
+    color: #193b29;
+    background: #fff;
+    border: 1px solid #dce9df;
+    border-radius: 8px;
+    outline: none;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.explore-filters input:focus,
+.explore-filters select:focus {
+    border-color: #078653;
+    box-shadow: 0 0 0 3px #0786531c;
+}
+
+.explore-clear-filters,
+.explore-secondary-button {
+    min-height: 42px;
+    padding: 10px 13px;
+    color: #087f50;
+    background: #fff;
+    border: 1px solid #dce9df;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.explore-clear-filters:hover,
+.explore-secondary-button:hover { background: #f0f8f2; }
+
+.explore-identity-note,
+.explore-request-note {
+    margin: 0 0 18px;
+    padding: 12px 15px;
+    color: #176b45;
+    background: #eaf7ef;
+    border: 1px solid #cce9d5;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.explore-request-error {
+    color: #9e352d;
+    background: #fff0ee;
+    border-color: #f6d1cc;
+}
+
+.explore-state {
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #78877e;
+    text-align: center;
+}
+
+.explore-spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #d4e8db;
+    border-top-color: #078653;
+    border-radius: 50%;
+    animation: explore-spin .75s linear infinite;
+}
+
+@keyframes explore-spin { to { transform: rotate(360deg); } }
+
+.explore-error-state p { color: #9e352d; }
+
+.explore-empty {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+    background: #fff;
+    border: 1px solid #e5eee8;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.explore-empty-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    color: #078653;
+    background: #eaf7ef;
+    border-radius: 15px;
+    font-size: 28px;
+}
+
+.explore-empty h2 { margin: 18px 0 8px; font-size: 19px; }
+.explore-empty p { margin-bottom: 18px; color: #89958d; font-size: 14px; }
+
+.explore-skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.explore-skill-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e5eee8;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px #173c2908;
+}
+
+.explore-skill-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.explore-category-chip {
+    max-width: 72%;
+    overflow: hidden;
+    padding: 6px 10px;
+    color: #087f50;
+    background: #eaf7ef;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.explore-level {
+    color: #89958d;
+    font-size: 11px;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.explore-skill-card h2 {
+    margin: 18px 0 9px;
+    color: #193b29;
+    font-size: 19px;
+    overflow-wrap: anywhere;
+}
+
+.explore-description {
+    flex: 1;
+    min-height: 58px;
+    color: #78877e;
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.explore-owner {
+    margin: 18px 0;
+    padding-top: 13px;
+    color: #41594a;
+    border-top: 1px solid #edf2ee;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.explore-owner span { margin-right: 4px; color: #89958d; font-weight: 400; }
+
+.explore-primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 10px 15px;
+    color: #fff;
+    background: #087f50;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.explore-primary-button:hover { background: #066a42; }
+.explore-primary-button:disabled { opacity: .65; cursor: wait; }
+
+@media (max-width: 900px) {
+    .explore-skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+    .explore-main { width: 90%; padding: 34px 0 54px; }
+    .explore-heading { align-items: flex-start; flex-direction: column; gap: 16px; }
+    .explore-filters { align-items: stretch; flex-direction: column; gap: 13px; padding: 16px; }
+    .explore-category-field { width: 100%; }
+    .explore-clear-filters { width: 100%; }
+    .explore-skill-grid { grid-template-columns: 1fr; }
+    .explore-skill-card { padding: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .explore-spinner { animation-duration: 1.5s; }
+}

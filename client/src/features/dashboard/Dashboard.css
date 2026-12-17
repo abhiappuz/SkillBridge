@@ -1,0 +1,99 @@
+.dashboard-page {
+    min-height: 100vh;
+    background: #f5faf7;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-content {
+    width: min(1160px, 88%);
+    margin: 0 auto;
+    padding: 45px 0 70px;
+}
+
+.dashboard-content header h1 {
+    color: #173c2b;
+    font-size: 30px;
+}
+
+.dashboard-content header p {
+    color: #78877e;
+    margin-top: 10px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #e5eee8;
+}
+
+.dashboard-card h3 {
+    color: #68786e;
+    font-size: 16px;
+}
+
+.dashboard-card h2 {
+    color: #078653;
+    font-size: 35px;
+    margin: 18px 0 8px;
+}
+
+.dashboard-card p { color: #89958d; }
+
+.dashboard-card .dashboard-card-status {
+    margin-top: 8px;
+    color: #68786e;
+    font-size: 12px;
+}
+
+.dashboard-card .dashboard-card-error {
+    margin-top: 8px;
+    color: #a4463f;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.dashboard-card-error button {
+    padding: 0;
+    color: #087f50;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.dashboard-welcome {
+    background: #e6f6ec;
+    padding: 40px;
+    border-radius: 16px;
+    margin-top: 35px;
+}
+
+.dashboard-welcome h2 { color: #173c2b; }
+.dashboard-welcome p { color: #65796c; margin: 15px 0 25px; }
+
+.dashboard-welcome button {
+    background: #078653;
+    color: white;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dashboard-welcome button:hover { background: #066a42; }
+
+@media (max-width: 800px) {
+    .dashboard-cards { grid-template-columns: 1fr; }
+    .dashboard-content { width: 90%; padding: 30px 0 50px; }
+    .dashboard-welcome { padding: 28px 22px; }
+}

@@ -1,0 +1,74 @@
+.learning-sessions-page { min-height: 100vh; color: #193b29; background: #f5faf7; }
+.learning-sessions-main { width: min(1160px, 88%); margin: 0 auto; padding: 48px 0 76px; }
+.learning-sessions-heading { margin-bottom: 28px; }
+.learning-sessions-eyebrow { margin: 0 0 10px; color: #078653; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
+.learning-sessions-heading h1 { margin: 0; color: #173c2b; font-size: clamp(32px, 4vw, 42px); letter-spacing: -1.5px; }
+.learning-sessions-heading > p:last-child { margin-top: 10px; color: #78877e; line-height: 1.6; }
+.learning-session-form-card, .learning-sessions-section { min-width: 0; padding: 24px; background: #fff; border: 1px solid #e5eee8; border-radius: 16px; box-shadow: 0 8px 28px #173c2908; }
+.learning-session-form-card { margin-bottom: 24px; }
+.learning-sessions-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; }
+.learning-sessions-section-heading h2 { margin: 0; color: #173c2b; font-size: 19px; }
+.learning-sessions-section-heading p { margin: 6px 0 0; color: #89958d; font-size: 12px; }
+.learning-sessions-section-heading > span { min-width: 34px; height: 34px; display: grid; place-items: center; color: #087f50; background: #eaf7ef; border-radius: 50%; font-weight: 700; }
+.learning-session-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.session-field { display: flex; flex-direction: column; gap: 7px; color: #41594a; font-size: 12px; font-weight: 700; }
+.session-field-wide { grid-column: 1 / -1; }
+.session-field input, .session-field select { width: 100%; min-height: 42px; padding: 10px 12px; color: #193b29; background: #fff; border: 1px solid #dce9df; border-radius: 8px; font: inherit; font-weight: 400; }
+.session-field input:focus, .session-field select:focus { outline: 2px solid #9bd9b8; border-color: #078653; }
+.session-form-submit { grid-column: 1 / -1; }
+.session-primary-action, .session-secondary-action { min-height: 36px; padding: 8px 13px; border-radius: 7px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.session-primary-action { color: #fff; background: #087f50; border: 1px solid #087f50; }
+.session-primary-action:hover { background: #066a42; }
+.session-secondary-action { color: #a4463f; background: #fff; border: 1px solid #ead6d4; }
+.session-secondary-action:hover { background: #fff5f4; }
+.session-primary-action:disabled, .session-secondary-action:disabled { opacity: .6; cursor: wait; }
+.learning-session-no-requests { padding: 16px; color: #78877e; background: #f8fbf9; border-radius: 10px; font-size: 13px; line-height: 1.6; }
+.learning-sessions-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 22px; }
+.learning-session-list { display: flex; flex-direction: column; gap: 12px; }
+.learning-session-card { padding: 17px; border: 1px solid #e6eee8; border-radius: 11px; }
+.learning-session-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.learning-session-card-top h3 { margin: 0; color: #193b29; font-size: 15px; overflow-wrap: anywhere; }
+.learning-session-card-top p { margin: 7px 0 0; color: #78877e; font-size: 12px; }
+.learning-session-card-top .learning-session-skill { color: #087f50; font-weight: 700; }
+.learning-session-status { flex: 0 0 auto; padding: 5px 9px; color: #856116; background: #fff4d6; border-radius: 20px; font-size: 10px; font-weight: 700; text-transform: capitalize; }
+.session-status-confirmed { color: #176b45; background: #e3f5e9; }
+.session-status-cancelled { color: #9e352d; background: #fff0ee; }
+.session-status-completed { color: #526677; background: #edf2f5; }
+.learning-session-details { display: flex; flex-direction: column; gap: 7px; margin-top: 14px; color: #66786c; font-size: 12px; overflow-wrap: anywhere; }
+.learning-session-confirm-note { margin: 12px 0 0; color: #78877e; font-size: 11px; }
+.learning-session-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.session-feedback { margin-top: 18px; padding-top: 16px; border-top: 1px solid #e6eee8; }
+.session-feedback h4 { margin: 0 0 10px; color: #173c2b; font-size: 13px; }
+.session-feedback form { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.feedback-star-selector { display: flex; gap: 3px; }
+.feedback-star { padding: 0 2px; color: #cbd5ce; background: transparent; border: 0; font-size: 26px; line-height: 1; cursor: pointer; }
+.feedback-star.is-selected { color: #e3a51a; }
+.feedback-star:focus-visible { outline: 2px solid #078653; outline-offset: 2px; border-radius: 3px; }
+.session-feedback-label { width: 100%; display: flex; flex-direction: column; gap: 7px; color: #41594a; font-size: 12px; font-weight: 700; }
+.session-feedback-label textarea { width: 100%; resize: vertical; padding: 10px 12px; color: #193b29; border: 1px solid #dce9df; border-radius: 8px; font: inherit; font-weight: 400; line-height: 1.5; }
+.session-feedback-label textarea:focus { outline: 2px solid #9bd9b8; border-color: #078653; }
+.feedback-stars-display { color: #e3a51a; font-size: 18px; letter-spacing: 2px; }
+.session-feedback-submitted > p:first-child { margin: 0 0 7px; color: #176b45; font-size: 12px; font-weight: 700; }
+.learner-feedback-details { display: flex; flex-direction: column; gap: 10px; }
+.learner-feedback-person, .session-feedback-empty { margin: 0; color: #66786c; font-size: 12px; }
+.learner-feedback-rating { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #41594a; font-size: 12px; }
+.session-feedback-review { margin: 10px 0 0; color: #66786c; font-size: 12px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.session-feedback-loading { margin-top: 16px; color: #78877e; font-size: 12px; }
+.session-feedback-error, .session-feedback-check-error { margin: 0; color: #9e352d; font-size: 12px; }
+.session-feedback-check-error { display: flex; align-items: center; gap: 10px; }
+.session-feedback-check-error button { padding: 6px 9px; color: #087f50; background: #fff; border: 1px solid #dce9df; border-radius: 6px; font: inherit; cursor: pointer; }
+.session-feedback-notice { margin: 0; color: #176b45; font-size: 12px; }
+.session-saving { align-self: center; color: #78877e; font-size: 12px; }
+.learning-sessions-empty { min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; background: #f8fbf9; border: 1px dashed #dce9df; border-radius: 12px; text-align: center; }
+.learning-sessions-empty h3 { margin: 0 0 8px; color: #41594a; font-size: 15px; }
+.learning-sessions-empty p { max-width: 300px; margin: 0; color: #89958d; font-size: 12px; line-height: 1.6; }
+.learning-sessions-error, .learning-sessions-notice { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; padding: 13px 16px; border-radius: 9px; font-size: 14px; }
+.learning-sessions-error { color: #9e352d; background: #fff0ee; border: 1px solid #f6d1cc; }
+.learning-sessions-error button { padding: 7px 10px; color: #087f50; background: #fff; border: 1px solid #dce9df; border-radius: 7px; font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.learning-sessions-notice { color: #176b45; background: #eaf7ef; border: 1px solid #cce9d5; }
+.learning-sessions-loading { min-height: 180px; display: flex; justify-content: center; align-items: center; gap: 12px; color: #78877e; }
+.learning-sessions-spinner { width: 22px; height: 22px; border: 3px solid #d4e8db; border-top-color: #078653; border-radius: 50%; animation: sessions-spin .75s linear infinite; }
+@keyframes sessions-spin { to { transform: rotate(360deg); } }
+@media (max-width: 850px) { .learning-sessions-groups { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .learning-sessions-main { width: 90%; padding: 34px 0 54px; } .learning-session-form-card, .learning-sessions-section { padding: 19px 16px; } .learning-session-form { grid-template-columns: 1fr; } .session-field-wide, .session-form-submit { grid-column: auto; } }
+@media (prefers-reduced-motion: reduce) { .learning-sessions-spinner { animation-duration: 1.5s; } }

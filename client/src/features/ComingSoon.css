@@ -1,0 +1,36 @@
+.coming-soon-page {
+    min-height: 100vh;
+    color: #193b29;
+    background: #f5faf7;
+}
+
+.coming-soon-content {
+    width: min(760px, 88%);
+    min-height: 55vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.coming-soon-eyebrow {
+    color: #078653;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.coming-soon-content h1 {
+    margin: 12px 0;
+    color: #173c2b;
+    font-size: clamp(30px, 5vw, 42px);
+}
+
+.coming-soon-content p {
+    max-width: 520px;
+    color: #78877e;
+    font-size: 15px;
+    line-height: 1.7;
+}
