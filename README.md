@@ -460,7 +460,7 @@ Results:
 ![Learning Requests](docs/screenshots/learning-requests.png)
 
 ### Learning Sessions
-![Learning Sessions](docs/screenshots/learning-sessions.png)
+![Learning Sessions](docs/screenshots/learning-session.png)
 
 ### Feedback
 ![Feedback](docs/screenshots/feedback.png)
